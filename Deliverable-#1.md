@@ -31,6 +31,23 @@ The app addresses issues present at nightclubs, such as managing reservations an
 <Desarrolle un diagrama de la arquitectura MVT del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVT en el diagrama.>
 
 # Funcionalidades interesantes:
+## Creation of Nightclubs: 
+Here we gave admins the ability to create nightclubs by specifying a name, address, description and a logo for their business.
+![image](https://github.com/user-attachments/assets/6ff43127-94cb-4e11-a9f5-5aa932f67491)
+
+## Creation of tickets for a nightclub:
+Each nightclub has the ability to create and personalize tickets they offer, with a ticket type, price and description.
+![image](https://github.com/user-attachments/assets/a984e474-cf3b-405d-8c0f-a05868155c81)
+![image](https://github.com/user-attachments/assets/f84d3e8a-127d-4880-ad5e-f30de446686f)
+
+## Cart functionality: 
+Users are able to add items to the cart and proceed to checkout, making their reservations valid for the nightclub they bought the tickets from. 
+![image](https://github.com/user-attachments/assets/237b08b1-05f6-498e-85d7-f284015c0809)
+
+## Admin Dashboard:
+Admins give this type of users the ability to create, modify, delete and add tickets to the nightclubs they create
+![image](https://github.com/user-attachments/assets/712dd25e-1269-4d17-bd6e-c47bdf5c4d18)
+
 
 # Pantallazos:
 ## Homepage:
