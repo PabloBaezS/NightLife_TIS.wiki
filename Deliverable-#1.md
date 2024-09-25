@@ -33,3 +33,12 @@ The app addresses issues present at nightclubs, such as managing reservations an
 # Funcionalidades interesantes:
 
 # Pantallazos:
+Homepage:
+![image](https://github.com/user-attachments/assets/4d067091-b97c-436d-adf6-1a499a63388f)
+Admin Dashboard: 
+![image](https://github.com/user-attachments/assets/8cd02d2a-a569-4b89-95b4-2f497d1bdfa0)
+Creating new NightClub: 
+![image](https://github.com/user-attachments/assets/aa3bc8fd-5736-408a-88ee-0875c835bbd6)
+
+
+
