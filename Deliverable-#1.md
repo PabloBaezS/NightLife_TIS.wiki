@@ -3,23 +3,23 @@
 ![LogoMARK_I (FINAL_ColoresIniciales)](https://github.com/user-attachments/assets/adfd3cc3-313f-4df0-bce9-ad9579ad5ff9)
 
 # 2. Verbal Definitive Model
-## Project's Aim
+## 2.1 Project's Aim
 NightLife is an app that centralizes all the nightclubs and entertainment venues in Medellín on one platform: The owners of these venues can post their events and sell tickets directly through the app, allowing users to buy tickets quickly and efficiently without having to wait in physical lines. Additionally, users are able to purchase consumables, such as drinks and other products directly from the app, enhancing their experience.
 
 The app addresses issues present at nightclubs, such as managing reservations and queue times, while also giving the business analytics tools to improve sales and change strategies if necessary and crowd management. We also offer increased security for our users by ensuring safe transactions and easy and reliable access to events.
 
-## Project's Scope
+## 2.2 Project's Scope
 * Initial scope includes integrating nightclubs and entertainment venues from Medellín, with the potential to expand to other cities in the future.
 * The app will allow users to buy tickets and consumables digitally, optimizing sales processes and reducing physical waiting lines at venues.
 *  Provide data analytics on user preferences, sales behavior, and real-time management of consumable inventory.
 * A future phase will include implementing a premium subscription system for users, offering exclusive benefits.
 
-## Involved stakeholders:
+## 2.3 Involved stakeholders:
 *  **End Users:** Young adults and tourists seeking a better and faster experience when attending nightlife events.
 * **NightClubs administrator and owners:** These stakeholders will manage their events and consumables through the platform, benefiting from increased visibility and more efficient ticket sales.
 * **Marketing and sales teams:** They will promote the platform via social media, websites, and physical venues such as hotels and nightclubs.
 
-## Benefits of the proposal:
+## 2.4 Benefits of the proposal:
 * **For users:** It will enhance their experience by allowing them to purchase tickets and consumables directly from their phone, avoiding queues and waiting times.
 * **Nightclubs:** They will increase the visibility and sales thanks to exposure provided by our app and marketing strategies. Owners are able to manage their reservations and capacity only using their phone, improving efficiency on their operations.
 * **Security and access:** We offer secure transactions, reducing financial risk for both users and nightclub owners. 
