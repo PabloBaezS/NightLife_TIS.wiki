@@ -28,7 +28,7 @@ The app addresses issues present at nightclubs, such as managing reservations an
 # 3. Class Diagram
 <Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas.>
 # 4. Architecture Diagram
-<Desarrolle un diagrama de la arquitectura MVT del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVT en el diagrama.>
+![Diagrama en blanco](https://github.com/user-attachments/assets/e6eed4ad-d156-434b-8d19-6b776d97a5fb)
 
 # Interesting Functionalities:
 ## Creation of Nightclubs: 
