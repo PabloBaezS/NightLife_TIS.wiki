@@ -26,7 +26,9 @@ The app addresses issues present at nightclubs, such as managing reservations an
 
 
 # 3. Class Diagram
-<Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas.>
+![ticketsClassDiagram](https://github.com/user-attachments/assets/f1cc96dc-dab0-4126-a606-9c0cb7f33d09)
+![usersClassDiagram](https://github.com/user-attachments/assets/c6b1c0c1-3c02-456b-8f55-e12efeb2fa94)
+
 # 4. Architecture Diagram
 ![Diagrama en blanco](https://github.com/user-attachments/assets/e6eed4ad-d156-434b-8d19-6b776d97a5fb)
 
