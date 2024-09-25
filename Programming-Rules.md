@@ -2,14 +2,18 @@
 
 It is important to follow a consistent coding style to maintain clarity and uniformity across all contributors. Below are the guidelines our team proposes.  
 
-## **Indentation and spacing:**  Use 4 spaces for indentation, avoid tabs.
-## **Naming Convention:** Variables and functions should be written in Snake_case and class names should follow PascalCase
-## **Comments and Documentation:** Inline comments should be used sparingly and only when the code is not self-explanatory.
-## **File organization:** Keep the structure modular. each app should have its own clear separation of MVT and URL´s.
+## **Indentation and spacing:**  
+Use 4 spaces for indentation, avoid tabs.
+## **Naming Convention:** 
+Variables and functions should be written in Snake_case and class names should follow PascalCase
+## **Comments and Documentation:** 
+Inline comments should be used sparingly and only when the code is not self-explanatory.
+## **File organization:** 
+Keep the structure modular. each app should have its own clear separation of MVT and URL´s.
 
 With these rules we ensure readability and easier collaborations on our Django project.
 
-# Programming rules: 
+# 2. Programming rules: 
 
 In order to maintain integrity and standar across the codebase: 
 
