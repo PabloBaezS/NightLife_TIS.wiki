@@ -30,7 +30,7 @@ The app addresses issues present at nightclubs, such as managing reservations an
 # 4. Architecture Diagram
 <Desarrolle un diagrama de la arquitectura MVT del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVT en el diagrama.>
 
-# Funcionalidades interesantes:
+# Interesting Functionalities:
 ## Creation of Nightclubs: 
 Here we gave admins the ability to create nightclubs by specifying a name, address, description and a logo for their business.
 ![image](https://github.com/user-attachments/assets/6ff43127-94cb-4e11-a9f5-5aa932f67491)
@@ -49,13 +49,17 @@ Admins give this type of users the ability to create, modify, delete and add tic
 ![image](https://github.com/user-attachments/assets/712dd25e-1269-4d17-bd6e-c47bdf5c4d18)
 
 
-# Pantallazos:
+# Screenshots:
 ## Homepage:
 ![image](https://github.com/user-attachments/assets/4d067091-b97c-436d-adf6-1a499a63388f)
 ## Admin Dashboard: 
 ![image](https://github.com/user-attachments/assets/8cd02d2a-a569-4b89-95b4-2f497d1bdfa0)
 ## Creating new NightClub: 
 ![image](https://github.com/user-attachments/assets/aa3bc8fd-5736-408a-88ee-0875c835bbd6)
+## Login / Sign Up:
+![image](https://github.com/user-attachments/assets/0cb9a4f4-5fcd-43ec-9450-a636fce6102e)
+![image](https://github.com/user-attachments/assets/81335e3d-5c40-4628-85f6-066b30018c84)
+
 
 
 
