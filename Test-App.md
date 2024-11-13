@@ -1,4 +1,4 @@
-### Tests in the NightLife App
+### Tests in NightLife 
 
 The purpose of testing in the NightLife app is to ensure that all core functionalities work as expected, providing a seamless and reliable experience for users. Automated tests help verify:
 
@@ -116,13 +116,13 @@ class NightClubListViewTest(TestCase):
 
     def test_nightclub_list_view_status_code(self):
         """Test if the nightclub list view returns a status code 200."""
-        response = self.client.get(reverse('nightclub-list'))  # Replace with your actual URL name
+        response = self.client.get(reverse('nightclub-list'))  
         self.assertEqual(response.status_code, 200)
 
     def test_nightclub_list_view_template(self):
         """Test if the correct template is used."""
         response = self.client.get(reverse('nightclub-list'))
-        self.assertTemplateUsed(response, 'tickets/nightclub_list.html')  # Replace with your actual template
+        self.assertTemplateUsed(response, 'tickets/nightclub_list.html') 
 
 
 class TicketListViewTest(TestCase):
@@ -132,12 +132,12 @@ class TicketListViewTest(TestCase):
 
     def test_ticket_list_view_status_code(self):
         """Test if the ticket list view returns a status code 200."""
-        response = self.client.get(reverse('ticket-list', kwargs={'pk': self.nightclub.id}))  # Adjust URL name
+        response = self.client.get(reverse('ticket-list', kwargs={'pk': self.nightclub.id}))
         self.assertEqual(response.status_code, 200)
 
     def test_ticket_list_view_template(self):
         """Test if the correct template is used."""
         response = self.client.get(reverse('ticket-list', kwargs={'pk': self.nightclub.id}))
-        self.assertTemplateUsed(response, 'tickets/ticket_list.html')  # Replace with your actual template
+        self.assertTemplateUsed(response, 'tickets/ticket_list.html')  
 
 ```
